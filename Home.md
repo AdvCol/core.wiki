@@ -12,3 +12,7 @@ Do you want to help? We need the following people to be able to succeed.
 * [[Adversary Coordinator]]
 * [[Research Assistant]]
 * [[Editor]]
+
+## Topics and research
+
+We want suggestions for topics and research on topics that we're currently working on. We're not quite set up to take them yet, but feel free to tell us about your ideas if you'd like, and we'll work on setting up systems to receive and make use of this info. 
