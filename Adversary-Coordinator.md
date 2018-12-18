@@ -7,6 +7,7 @@ Your mission is to help the [[Contributors|Contributor]] complete their research
 ## FAQ
 
 > What do I do first?
+
 We'll connect you with your contributors, and their topic. From there, you should make sure someone (you or them) captures a statement of their initial positions, and then you should provide them with any initial research we've collected for the topic. Make sure to agree on tools, and get access to whatever interim documents they create, so that we have the full record of the process. In the end, we're going to want:
 * Initial position statements
 * Contributor biographies
@@ -14,10 +15,13 @@ We'll connect you with your contributors, and their topic. From there, you shoul
 * (ideally) interpretation statements about each piece of research
 
 > My contributors are asking about finding, understanding, and interpreting research
+
 Connect them with a [[Research Assistant]].
 
 > My contributors can't agree.
+
 Talk to them. Work out whether the issue is a disagreement with how pieces of research are being interpreted, or something else. If you still can't get them to agree, bring it up with us and we'll help you.
 
 > My contributors are done!
+
 First, make sure that they have agreed on at least one of the major issues at stake. Then, hand them off to an [[Editor]] to help them finalize their draft. 
