@@ -20,9 +20,11 @@ You are someone who:
 ## FAQ
 
 > Who do I ask ...?
+
 All questions should be directed to your Adversary Coordinator.
 
 > How much time will this require?
+
 That's one of our questions for you! In general, we see this as a compatibility issue, not a hard requirement. Someone who puts in a few hours a month won't work well, probably, with someone who puts in a few hours a day. But there's no reason a few hours a month, or a burst of a few days at the end of every semester, or any other schedule _can't_ work, as long as the partners are aligned.
 
 
