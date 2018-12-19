@@ -9,7 +9,7 @@ This wiki is our repository of how we're going about accomplishing this.
 Do you want to help? We need the following people to be able to succeed.
 
 * [[Contributor]] (aka Adversary)
-* [[Adversary Coordinator]]
+* [[Contributor Coordinator]]
 * [[Research Assistant]]
 * [[Editor]]
 
