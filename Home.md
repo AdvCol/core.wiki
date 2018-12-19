@@ -21,7 +21,7 @@ We want suggestions for topics and research on topics that we're currently worki
 
 > How can I contribute?
 
-* If you'd like to be a contributor, please *let us know* what topics you could work on. You can check our *topic listing* to see if there's anything that's interesting to you.
-* If not, please check out our *topic listing* and *send in* any research that's relevant to any topic that you're interested in.
+* If you'd like to be a contributor, please **let us know** what topics you could work on. You can check our **topic listing** to see if there's anything that's interesting to you.
+* If not, please check out our **topic listing** and **send in** any research that's relevant to any topic that you're interested in.
 
 (bolded items are things that we're working on making)
