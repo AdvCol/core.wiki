@@ -4,6 +4,10 @@
 
 Your mission is to help the [[Contributors|Contributor]] complete their research, discussion, and writing. You should be their first person to ask questions of, and if there's anything they need that we can help them with, you should help them or connect them with those who can. 
 
+## How
+
+These are sensitive subjects, and contributors are liable to have difficulty working together. We're looking to match contributors who work well together, and we always need to check in and make sure. Be aware that contributors may have different levels of sensitivity, may communicate differently, and may need someone to arbitrate disputes. 
+
 ## FAQ
 
 > What do I do first?
