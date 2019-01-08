@@ -7,7 +7,7 @@ contributors and coordinators pledge to making participation in our project and
 our community a harassment-free experience for everyone, regardless of age, body
 size, disability, ethnicity, sex characteristics, gender identity and expression,
 level of experience, education, socio-economic status, nationality, personal
-appearance, race, religion, sexual identity and orientation, or political opinion or ideology. 
+appearance, race, religion, sexual identity and orientation, political opinion or ideology. 
 
 We pledge as an organization to support you in having difficult conversations. If there's anything we can do to help you succeed at talking about difficult issues with people who disagree with you, we want to assist. 
 
