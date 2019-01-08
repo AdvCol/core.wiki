@@ -9,8 +9,6 @@ size, disability, ethnicity, sex characteristics, gender identity and expression
 level of experience, education, socio-economic status, nationality, personal
 appearance, race, religion, sexual identity and orientation, political opinion or ideology. 
 
-We the coordinators pledge to support you in having difficult conversations. If there's anything we can do to help you succeed at talking about difficult issues with people who disagree with you, it is part of our role to assist you. 
-
 ## Our Standards
 
 Examples of behavior that contributes to creating a positive environment
@@ -35,12 +33,12 @@ Examples of unacceptable behavior by participants include:
 
 As a volunteer with the Adversarial Collective, you will be exposed to people who strongly disagree with you, possibly about topics which you care deeply about, or are personally meaningful to you. As a result, we expect participants to go above and beyond just following listed guidelines, and seek to actively work toward conflict resolution by assuming good faith, even when discussing difficult issues, where it seems obvious that alternative opinions are just wrong. 
 
-Beyond working to create a positive environment, we also ask you to:
+Beyond working to create a positive environment, we also expect you to:
 * Assume positive intent
 * Look to understand an argument you think you might disagree with before disagreeing. Ask clarifying questions to make sure you understand it before opposing it.
 * Tell participants if the way they are talking is triggering you
 * Hold onto messages that are written in passion for at least 6, and preferably 24 hours before sending them
-
+* Reflect others arguments in more neutral language if you see conflict happening that you can be neutral on.
 
 ## Our Responsibilities
 
