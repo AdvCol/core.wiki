@@ -33,7 +33,7 @@ Examples of unacceptable behavior by participants include:
 * Other conduct which could reasonably be considered inappropriate in a
   professional setting
 
-As a volunteer with the Adversarial Collective, you will be exposed to people who strongly disagree with you, possibly about topics which you care deeply about, or are personally meaningful to you. As a result, we expect participants to go above and beyond the baseline acceptable and unacceptable behavior listed above and seek to actively assume good faith, even when discussing difficult issues, where it seems obvious that alternative opinions are just wrong. 
+As a volunteer with the Adversarial Collective, you will be exposed to people who strongly disagree with you, possibly about topics which you care deeply about, or are personally meaningful to you. As a result, we expect participants to go above and beyond just following listed guidelines, and seek to actively work toward conflict resolution by assuming good faith, even when discussing difficult issues, where it seems obvious that alternative opinions are just wrong. 
 
 Beyond working to create a positive environment, we also ask you to:
 * Assume positive intent
