@@ -6,7 +6,7 @@ We seek to discover the truth about topics where currently, different groups hol
 
 We are a volunteer group with a mission of learning about, documenting, and advocating for a position on topics of fact and policy. Often these topics are controversial, though we do not require that a topic to be controversial to consider it, only that it have significant support for multiple competing beliefs. 
 
-We are nonpartisan, and welcome ideologues along multiple spectra, along with the unaligned, equally. We are against echo chambers, and seek to carefully connect those who disagree, and provide them with enough structure to usefully disagree, research, review evidence, and come to unified conclusions. 
+We welcome participants regardless of their beliefs or partisan affiliations. We are against echo chambers, and seek to carefully connect those who disagree, and provide them with enough structure to usefully disagree, research, review evidence, and come to unified conclusions. 
 
 ## How
 
